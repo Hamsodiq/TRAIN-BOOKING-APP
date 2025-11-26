@@ -1,0 +1,177 @@
+:root{
+  --muted: #637083;
+  --accent: #18a43a;
+  --border: #d6dce2;
+  --bg: #ffffff;
+  --text: #0e1720;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.container {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* LEFT SIDE */
+.left {
+  flex: 1 1 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 70px;
+  background: #fff;
+}
+
+.inner {
+  width: 400px;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 35px;
+}
+
+.logo .icon {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.logo .text {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Headings & text */
+h1 {
+  margin: 0 0 10px 0;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.lead {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+strong {
+  color: #000;
+  font-weight: 600;
+}
+
+/* OTP boxes */
+.code-row {
+  display: flex;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.code-box {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  border: 2px solid var(--border);
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+  outline: none;
+  transition: box-shadow .18s, transform .18s, border-color .18s;
+}
+
+.code-box:focus {
+  border-color: var(--accent);
+  box-shadow: 0 8px 20px rgba(24,164,58,0.12);
+  transform: translateY(-3px);
+}
+
+.confirmCode{
+  background-color: #18a43a;
+  color: #fff;
+  border: 1px;
+  border-radius: #18a43a 10px;
+  width: 150px;
+  height: 50px;
+  margin-left: 130px;
+  margin-top: 40px;
+}
+
+/* Helper text */
+.helper {
+  margin-top: 20px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.helper a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.helper a:hover {
+  text-decoration: underline;
+}
+
+/* RIGHT SIDE IMAGE */
+.right {
+  flex: 1 1 50%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .left {
+    padding: 30px;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+  .inner {
+    width: 100%;
+  }
+
+  .right img {
+    height: 40vh;
+  }
+
+  .code-box {
+    width: 48px;
+    height: 48px;
+  }
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Verification</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/emailverifcation.css">
+    <script src="../js/emailverification.js"></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- LEFT SIDE -->
+        <aside class="left">
+            <div class="inner">
+
+                <div class="logo">
+                    <div class="icon">E</div>
+                    <div class="text">Easylyft</div>
+                </div>
+
+                <h1>Check your mail</h1>
+
+                <p class="lead">
+                    A 6-digit code has been sent to <strong>jamesdoe@gmail.com</strong>.<br>
+                    Please enter it below to verify your account.
+                </p>
+
+                <form id="code-form" autocomplete="off">
+                    <div class="code-row">
+                        <input maxlength="1" class="code-box">
+                        <input maxlength="1" class="code-box">
+                        <input maxlength="1" class="code-box">
+                        <input maxlength="1" class="code-box">
+                        <input maxlength="1" class="code-box">
+                        <input maxlength="1" class="code-box">
+                    </div>
+
+                    <p class="helper">
+                        Didn't receive the code?
+                        <a href="#" id="resend">Resend Code</a>
+                    </p>
+                    <div>
+                        <span id="inputCodeOutput"></span>
+                    </div>
+
+                    <button class="confirmCode" id="code">Confirm Code</button>
+                </form>
+
+            </div>
+        </aside>
+
+        <!-- RIGHT IMAGE SIDE -->
+        <div class="right">
+            <img src="../assets/train.png" alt="Train Image">
+        </div>
+
+    </div>
+
+  
+</body>
+</html>

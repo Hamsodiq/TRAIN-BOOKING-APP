@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/index.css">
+  <script src="../user.js"></script>
+  <script src="../data_repository.js"></script>
+  <script src="../js/index.js"></script>
+  <title>Easylft Signup</title>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left">
+        <!-- Logo -->
+        <img src="../assets/train logo1.png" class="logo" alt="logo">
+        <div class="welcome">
+            <h1>Welcome to Easylft 👋</h1>
+            <p>Fill the information below to create a new account</p>
+
+            <form id="signupForm">
+
+            <!-- First Name -->
+            <div class="input-wrap">
+                <label>First Name</label>
+                <input type="text" id="fname" class="input" placeholder="Enter your first name" required>
+            </div>
+
+            <!-- Last Name -->
+            <div class="input-wrap">
+                <label>Last Name</label>
+                <input type="text" id="lname" class="input" placeholder="Enter your last name" required>
+            </div>
+
+            <!-- Email -->
+            <div class="input-wrap">
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <!-- Password -->
+            <div class="input-wrap password-row">
+                <label>Create a password</label>
+                <input id="password" type="password" placeholder="Create a password" required minlength="8">
+                <i class="fa-regular fa-eye password-toggle" id="togglePwd"></i>
+                <div class="hint">Must be at least 8 characters</div>
+            </div>
+
+            <!-- Confirm Password -->
+            <div class="input-wrap password-row">
+                <label>Confirm Password</label>
+                <input id="confirmPassword" type="password" placeholder="Confirm password" required>
+                <i class="fa-regular fa-eye password-toggle" id="togglePwd2"></i>
+            </div>
+
+            <div class="input-wrap">
+                <span id="outputMessage"></span>
+            </div>
+
+            <!-- Checkbox -->
+            <div class="terms">
+                <input type="checkbox" id="agree">
+                <label for="agree">
+                By proceeding with the registration, I confirm that I have<br> read and accept the 
+                <a href="#">Privacy Policy</a> and <a href="#">Terms of Service</a>
+                </label>
+            </div>
+
+            <!-- Submit -->
+            <button id="signupBtn" disabled>Sign Up</button>
+
+            <p class="login-text">Already have an account? <a href="#">Log In</a></p>
+
+            </form>
+
+
+        </div>
+        
+    </div>
+
+    <div class="right">
+        <img src="../assets/train.png" alt="train" height="500px">
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Inter, sans-serif;
+}
+
+body {
+    background: #ffffff;
+    height: 100vh;
+}
+
+/* ------------------ HEADER ------------------ */
+.top-nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 30px;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo img {
+    width: 200px;
+}
+
+.logo span {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+.avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+}
+
+.arrow {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* ------------------ CENTER CARD ------------------ */
+.center-card {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 70px;
+}
+
+.card {
+    width: 500px;
+    background: #fff;
+    padding: 40px 35px;
+    border-radius: 16px;
+    box-shadow: 0px 4px 20px rgba(0,0,0,0.06);
+}
+
+.card h2 {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.subtitle {
+    font-size: 14px;
+    margin-top: 4px;
+    color: #6f6f6f;
+}
+
+/* ------------------ FORM ------------------ */
+.form-group {
+    margin-top: 25px;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.select-box {
+    background: #fafafa;
+    border: 1px solid #e5e5e5;
+    padding: 12px 14px;
+    border-radius: 8px;
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+}
+
+select, input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    font-size: 14px;
+    outline: none;
+}
+
+/* 2-column layout */
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+/* Continue Button */
+.continue-btn {
+    width: 100%;
+    background: #11a63a;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    margin-top: 30px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.continue-btn:hover {
+    background: #0f8d32;
+}
+
+/* ------------------ RESPONSIVE ------------------ */
+@media(max-width: 600px) {
+    .card {
+        width: 90%;
+    }
+
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+}

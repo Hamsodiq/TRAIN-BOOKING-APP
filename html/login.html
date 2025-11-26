@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Easylyft — Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/login.css"/>
+  <script src="../data_repository.js"></script>
+  <script src="../js/login.js"></script>
+</head>
+<body>
+  <div class="split">
+    <div class="left">
+      <div class="logo">
+        <img src="../assets/train logo1.png" class="logo1" alt="logo">
+      </div>
+
+      <div class="hero">
+        <h1>Welcome Back! <span style="font-size:20px;">😎</span></h1>
+        <p class="subtitle">Fill your personal information to continue</p>
+
+        <form id="loginForm" onsubmit="return false;">
+          <div class="field">
+            <label for="email">Email Address</label>
+            <input id="email" class="input" type="email" placeholder="Enter your email" required />
+          </div>
+
+          <div class="input-wrap password-row">
+              <label>Create a password</label>
+              <input id="password" type="password" placeholder="Create a password" required minlength="8" class="input">
+              <i class="fa-regular fa-eye password-toggle" id="togglePwd"></i>
+              <!-- <div class="hint">Must be at least 8 characters</div> -->
+          </div>
+          <div class="field">
+            <span id="outputMessage"></span>
+          </div>
+          
+
+
+          <div class="remember-row">
+            <label class="chk" for="remember">
+              <input id="remember" type="checkbox" checked />
+              <span class="box">
+                <svg width="12" height="10" viewBox="0 0 12 10" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M1 5.2L4.3 8.5L11 1" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span>Remember me</span>
+            </label>
+
+            <a href="../html/forgotPassword.html" class="forgot">Forget Password</a>
+          </div>
+
+          <button id="signin" class="btn" type="submit">Sign In</button>
+
+          <p class="small">Don't have an account? <a href="#">Sign Up</a></p>
+        </form>
+      </div>
+    </div>
+
+    <div class="right">
+      <img class="hero-image" src="../assets/train.png" alt="train image"/>
+    </div>
+  </div>
+
+</body>
+</html>
